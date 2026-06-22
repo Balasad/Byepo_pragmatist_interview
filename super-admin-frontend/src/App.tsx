@@ -1,7 +1,12 @@
+import { BrowserRouter as Router } from 'react-router-dom';
 import SuperAdminPortal from './pages/SuperAdminPortal';
 
 function App() {
-  return <SuperAdminPortal />;
+  return (
+    <Router>
+      <SuperAdminPortal />
+    </Router>
+  );
 }
 
 export default App;
